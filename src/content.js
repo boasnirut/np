@@ -50,11 +50,11 @@ export const navItems = [
   {
     label: 'บริการ',
     children: [
+      { label: 'GDCC e-Office', href: 'https://lei1.office.obec.go.th/portal/home', external: true },
       { label: 'ตรวจสอบผลการเรียน', href: '/services/results' },
       { label: 'ดาวน์โหลดเอกสาร/คำร้อง', href: '/services/downloads' },
       { label: 'ถาม-ตอบ (Q&A)', href: '/services/qa' },
       { label: 'แจ้งเรื่องร้องเรียน', href: '/services/complaints' },
-      { label: 'GDCC e-Office', href: 'https://lei1.office.obec.go.th/portal/home', external: true },
     ],
   },
   { label: 'ติดต่อเรา', href: '/contact' },
